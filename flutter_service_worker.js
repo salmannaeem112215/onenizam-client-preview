@@ -19,8 +19,8 @@ const RESOURCES = {"_redirects": "6a02faf7ea2a9584134ffe15779a0e44",
 "assets/packages/timezone/data/latest_all.tzf": "f5b4e49cdd69d215fc099d26a02f7394",
 "assets/packages/flutter_map/lib/assets/flutter_map_logo.png": "208d63cc917af9713fc9572bd5c09362",
 "version.json": "ab38c24db3463fe2bebdcdf766a5e8d2",
-"index.html": "d26007769f7a3391dd77414ba3defe28",
-"/": "d26007769f7a3391dd77414ba3defe28",
+"index.html": "048ed2b4ee281be75c960ede4ececac5",
+"/": "048ed2b4ee281be75c960ede4ececac5",
 "icons/Icon-maskable-192.png": "c457ef57daa1d16f64b27b786ec2ea3c",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
 "icons/Icon-512.png": "96e752610906ba2a93c65f8abe1645f1",
@@ -39,9 +39,9 @@ const RESOURCES = {"_redirects": "6a02faf7ea2a9584134ffe15779a0e44",
 "canvaskit/canvaskit.js": "8331fe38e66b3a898c4f37648aaf7ee2",
 "canvaskit/skwasm.wasm": "7e5f3afdd3b0747a1fd4517cea239898",
 "canvaskit/skwasm_heavy.js.symbols": "0755b4fb399918388d71b59ad390b055",
-"flutter_bootstrap.js": "c7ff46a8b4f5d21b33c29174fc34df64",
+"flutter_bootstrap.js": "2574eb9e0aa09acc63a88a609bd3be26",
 "manifest.json": "c9a4a157cf5b37e988b24704542c71e2",
-"main.dart.js": "bc534b745b800eb0f4b7e32e702cc5f2"};
+"main.dart.js": "a126b723f4d6937d074981856d9cd19a"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",
