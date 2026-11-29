@@ -1,0 +1,170 @@
+[
+  {
+    "id": "service-1",
+    "displayId": "SVC-0001",
+    "name": "Signature Haircut",
+    "category": "Haircuts",
+    "price": 150000,
+    "duration": 45,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-1"
+    ]
+  },
+  {
+    "id": "service-2",
+    "displayId": "SVC-0002",
+    "name": "Beard Trim",
+    "category": "Haircuts",
+    "price": 80000,
+    "duration": 30,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-2"
+    ]
+  },
+  {
+    "id": "service-3",
+    "displayId": "SVC-0003",
+    "name": "Kids Trim",
+    "category": "Haircuts",
+    "price": 100000,
+    "duration": 30,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-3"
+    ]
+  },
+  {
+    "id": "service-4",
+    "displayId": "SVC-0004",
+    "name": "Blow Dry",
+    "category": "Styling",
+    "price": 180000,
+    "duration": 45,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-4"
+    ]
+  },
+  {
+    "id": "service-5",
+    "displayId": "SVC-0005",
+    "name": "Bridal Styling",
+    "category": "Styling",
+    "price": 1500000,
+    "duration": 120,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-5"
+    ]
+  },
+  {
+    "id": "service-6",
+    "displayId": "SVC-0006",
+    "name": "Hair Colour",
+    "category": "Colour",
+    "price": 650000,
+    "duration": 90,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-6"
+    ]
+  },
+  {
+    "id": "service-7",
+    "displayId": "SVC-0007",
+    "name": "Balayage",
+    "category": "Colour",
+    "price": 1200000,
+    "duration": 120,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-7"
+    ]
+  },
+  {
+    "id": "service-8",
+    "displayId": "SVC-0008",
+    "name": "Root Retouch",
+    "category": "Colour",
+    "price": 350000,
+    "duration": 60,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-8"
+    ]
+  },
+  {
+    "id": "service-9",
+    "displayId": "SVC-0009",
+    "name": "Deep Conditioning",
+    "category": "Treatments",
+    "price": 250000,
+    "duration": 45,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-9"
+    ]
+  },
+  {
+    "id": "service-10",
+    "displayId": "SVC-0010",
+    "name": "Signature Facial",
+    "category": "Treatments",
+    "price": 450000,
+    "duration": 60,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-10"
+    ]
+  },
+  {
+    "id": "service-11",
+    "displayId": "SVC-0011",
+    "name": "Manicure",
+    "category": "Nails",
+    "price": 200000,
+    "duration": 45,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-1"
+    ]
+  },
+  {
+    "id": "service-12",
+    "displayId": "SVC-0012",
+    "name": "Pedicure",
+    "category": "Nails",
+    "price": 250000,
+    "duration": 60,
+    "active": true,
+    "delivery": "In person",
+    "description": "A considered service, tailored to your needs.",
+    "resourceIds": [
+      "resource-2"
+    ]
+  }
+]

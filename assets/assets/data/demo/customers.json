@@ -1,0 +1,242 @@
+[
+  {
+    "id": "customer-1",
+    "displayId": "CUS-0001",
+    "name": "Ayesha Khan",
+    "email": "ayesha.khan@example.com",
+    "phone": "+923001230000",
+    "segment": "VIP",
+    "status": "At risk",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-2",
+    "displayId": "CUS-0002",
+    "name": "Omer Siddiqui",
+    "email": "omer.siddiqui@example.com",
+    "phone": "+923001230001",
+    "segment": "Returning",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-3",
+    "displayId": "CUS-0003",
+    "name": "Hina Raza",
+    "email": "hina.raza@example.com",
+    "phone": "+923001230002",
+    "segment": "New",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-4",
+    "displayId": "CUS-0004",
+    "name": "Usman Tariq",
+    "email": "usman.tariq@example.com",
+    "phone": "+923001230003",
+    "segment": "VIP",
+    "status": "Active",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-5",
+    "displayId": "CUS-0005",
+    "name": "Maha Ali",
+    "email": "maha.ali@example.com",
+    "phone": "+923001230004",
+    "segment": "Returning",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-6",
+    "displayId": "CUS-0006",
+    "name": "Danish Shah",
+    "email": "danish.shah@example.com",
+    "phone": "+923001230005",
+    "segment": "New",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-7",
+    "displayId": "CUS-0007",
+    "name": "Amna Khalid",
+    "email": "amna.khalid@example.com",
+    "phone": "+923001230006",
+    "segment": "VIP",
+    "status": "Active",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-8",
+    "displayId": "CUS-0008",
+    "name": "Rehan Aziz",
+    "email": "rehan.aziz@example.com",
+    "phone": "+923001230007",
+    "segment": "Returning",
+    "status": "At risk",
+    "notes": ""
+  },
+  {
+    "id": "customer-9",
+    "displayId": "CUS-0009",
+    "name": "Fatima Noor",
+    "email": "fatima.noor@example.com",
+    "phone": "+923001230008",
+    "segment": "New",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-10",
+    "displayId": "CUS-0010",
+    "name": "Bilal Ahmed",
+    "email": "bilal.ahmed@example.com",
+    "phone": "+923001230009",
+    "segment": "VIP",
+    "status": "Active",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-11",
+    "displayId": "CUS-0011",
+    "name": "Sara Malik",
+    "email": "sara.malik@example.com",
+    "phone": "+923001230010",
+    "segment": "Returning",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-12",
+    "displayId": "CUS-0012",
+    "name": "Ali Hassan",
+    "email": "ali.hassan@example.com",
+    "phone": "+923001230011",
+    "segment": "New",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-13",
+    "displayId": "CUS-0013",
+    "name": "Zara Shah",
+    "email": "zara.shah@example.com",
+    "phone": "+923001230012",
+    "segment": "VIP",
+    "status": "Active",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-14",
+    "displayId": "CUS-0014",
+    "name": "Hamza Iqbal",
+    "email": "hamza.iqbal@example.com",
+    "phone": "+923001230013",
+    "segment": "Returning",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-15",
+    "displayId": "CUS-0015",
+    "name": "Maryam Riaz",
+    "email": "maryam.riaz@example.com",
+    "phone": "+923001230014",
+    "segment": "New",
+    "status": "At risk",
+    "notes": ""
+  },
+  {
+    "id": "customer-16",
+    "displayId": "CUS-0016",
+    "name": "Hassan Ali",
+    "email": "hassan.ali@example.com",
+    "phone": "+923001230015",
+    "segment": "VIP",
+    "status": "Active",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-17",
+    "displayId": "CUS-0017",
+    "name": "Noor Fatima",
+    "email": "noor.fatima@example.com",
+    "phone": "+923001230016",
+    "segment": "Returning",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-18",
+    "displayId": "CUS-0018",
+    "name": "Ahmed Raza",
+    "email": "ahmed.raza@example.com",
+    "phone": "+923001230017",
+    "segment": "New",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-19",
+    "displayId": "CUS-0019",
+    "name": "Sana Ahmed",
+    "email": "sana.ahmed@example.com",
+    "phone": "+923001230018",
+    "segment": "VIP",
+    "status": "Active",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-20",
+    "displayId": "CUS-0020",
+    "name": "Faisal Khan",
+    "email": "faisal.khan@example.com",
+    "phone": "+923001230019",
+    "segment": "Returning",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-21",
+    "displayId": "CUS-0021",
+    "name": "Iqra Aslam",
+    "email": "iqra.aslam@example.com",
+    "phone": "+923001230020",
+    "segment": "New",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-22",
+    "displayId": "CUS-0022",
+    "name": "Saad Javed",
+    "email": "saad.javed@example.com",
+    "phone": "+923001230021",
+    "segment": "VIP",
+    "status": "At risk",
+    "notes": "Prefers a quiet appointment."
+  },
+  {
+    "id": "customer-23",
+    "displayId": "CUS-0023",
+    "name": "Anum Tariq",
+    "email": "anum.tariq@example.com",
+    "phone": "+923001230022",
+    "segment": "Returning",
+    "status": "Active",
+    "notes": ""
+  },
+  {
+    "id": "customer-24",
+    "displayId": "CUS-0024",
+    "name": "Asim Noor",
+    "email": "asim.noor@example.com",
+    "phone": "+923001230023",
+    "segment": "New",
+    "status": "Archived",
+    "notes": ""
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "id": "review-1",
+    "customerId": "customer-1",
+    "serviceId": "service-1",
+    "staffId": "staff-1",
+    "rating": 5,
+    "date": "2026-10-16",
+    "text": "Wonderful experience. The team made me feel welcome.",
+    "photos": [
+      "/web/assets/media/demo/salon.svg"
+    ],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-2",
+    "customerId": "customer-2",
+    "serviceId": "service-2",
+    "staffId": "staff-2",
+    "rating": 4,
+    "date": "2026-10-15",
+    "text": "Loved my haircut. Will visit again!",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-3",
+    "customerId": "customer-3",
+    "serviceId": "service-3",
+    "staffId": "staff-3",
+    "rating": 5,
+    "date": "2026-10-14",
+    "text": "A lovely studio with thoughtful service.",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-4",
+    "customerId": "customer-4",
+    "serviceId": "service-4",
+    "staffId": "staff-4",
+    "rating": 3,
+    "date": "2026-10-13",
+    "text": "Wonderful experience. The team made me feel welcome.",
+    "photos": [
+      "/web/assets/media/demo/salon.svg"
+    ],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-5",
+    "customerId": "customer-5",
+    "serviceId": "service-5",
+    "staffId": "staff-5",
+    "rating": 5,
+    "date": "2026-10-12",
+    "text": "Loved my haircut. Will visit again!",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-6",
+    "customerId": "customer-6",
+    "serviceId": "service-6",
+    "staffId": "staff-6",
+    "rating": 4,
+    "date": "2026-10-11",
+    "text": "A lovely studio with thoughtful service.",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-7",
+    "customerId": "customer-7",
+    "serviceId": "service-7",
+    "staffId": "staff-7",
+    "rating": 5,
+    "date": "2026-10-10",
+    "text": "Wonderful experience. The team made me feel welcome.",
+    "photos": [
+      "/web/assets/media/demo/salon.svg"
+    ],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-8",
+    "customerId": "customer-8",
+    "serviceId": "service-8",
+    "staffId": "staff-8",
+    "rating": 4,
+    "date": "2026-10-09",
+    "text": "Loved my haircut. Will visit again!",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-9",
+    "customerId": "customer-9",
+    "serviceId": "service-9",
+    "staffId": "staff-1",
+    "rating": 5,
+    "date": "2026-10-08",
+    "text": "A lovely studio with thoughtful service.",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-10",
+    "customerId": "customer-10",
+    "serviceId": "service-10",
+    "staffId": "staff-2",
+    "rating": 3,
+    "date": "2026-10-07",
+    "text": "Wonderful experience. The team made me feel welcome.",
+    "photos": [
+      "/web/assets/media/demo/salon.svg"
+    ],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-11",
+    "customerId": "customer-11",
+    "serviceId": "service-11",
+    "staffId": "staff-3",
+    "rating": 5,
+    "date": "2026-10-06",
+    "text": "Loved my haircut. Will visit again!",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  },
+  {
+    "id": "review-12",
+    "customerId": "customer-12",
+    "serviceId": "service-12",
+    "staffId": "staff-4",
+    "rating": 4,
+    "date": "2026-10-05",
+    "text": "A lovely studio with thoughtful service.",
+    "photos": [],
+    "reply": "",
+    "draft": "",
+    "scheduled": ""
+  }
+]

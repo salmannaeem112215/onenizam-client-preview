@@ -1,0 +1,92 @@
+[
+  {
+    "id": "conversation-1",
+    "customerId": "customer-1",
+    "unread": true,
+    "status": "Open",
+    "messages": [
+      {
+        "id": "message-1",
+        "text": "Hello! Could you confirm my appointment?",
+        "direction": "in",
+        "date": "2026-10-16",
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": "conversation-2",
+    "customerId": "customer-2",
+    "unread": false,
+    "status": "Open",
+    "messages": [
+      {
+        "id": "message-2",
+        "text": "Hello! Could you confirm my appointment?",
+        "direction": "in",
+        "date": "2026-10-16",
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": "conversation-3",
+    "customerId": "customer-3",
+    "unread": true,
+    "status": "Open",
+    "messages": [
+      {
+        "id": "message-3",
+        "text": "Hello! Could you confirm my appointment?",
+        "direction": "in",
+        "date": "2026-10-16",
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": "conversation-4",
+    "customerId": "customer-4",
+    "unread": false,
+    "status": "Open",
+    "messages": [
+      {
+        "id": "message-4",
+        "text": "Hello! Could you confirm my appointment?",
+        "direction": "in",
+        "date": "2026-10-16",
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": "conversation-5",
+    "customerId": "customer-5",
+    "unread": true,
+    "status": "Open",
+    "messages": [
+      {
+        "id": "message-5",
+        "text": "Hello! Could you confirm my appointment?",
+        "direction": "in",
+        "date": "2026-10-16",
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": "conversation-6",
+    "customerId": "customer-6",
+    "unread": false,
+    "status": "Open",
+    "messages": [
+      {
+        "id": "message-6",
+        "text": "Hello! Could you confirm my appointment?",
+        "direction": "in",
+        "date": "2026-10-16",
+        "attachments": []
+      }
+    ]
+  }
+]

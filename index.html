@@ -1,111 +1,49 @@
 <!DOCTYPE html>
 <html>
-  <head>
-  <base href="/" />
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
 
-  <!-- SEO -->
-  <title>OneNizam Business - Grow Your Salon, Barber & Beauty Business in Pakistan</title>
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
 
-  <meta
-    name="description"
-    content="OneNizam Business helps salon owners, barbers, makeup artists, and beauty professionals grow their business in Pakistan. Manage bookings, reach new customers, increase visibility, and grow your income online."
-  />
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
 
-  <meta
-    name="keywords"
-    content="salon business Pakistan, beauty business Pakistan, barber business app, salon management system Pakistan, online booking system, grow salon customers, makeup artist business, beauty parlor management, OneNizam Business"
-  />
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
 
-  <meta name="author" content="OneNizam Business" />
-  <meta name="robots" content="index, follow" />
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Manage bookings, customers, services, sales and business conversations with ONE NIZAM Business.">
 
-  <!-- Canonical -->
-  <link rel="canonical" href="https://business.onenizam.com" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://business.onenizam.com" />
-  <meta
-    property="og:title"
-    content="OneNizam Business - Grow Your Salon & Beauty Business in Pakistan"
-  />
-  <meta
-    property="og:description"
-    content="Manage bookings, get more customers, and grow your salon or beauty business with OneNizam Business."
-  />
-  <meta property="og:image" content="https://business.onenizam.com-og.jpg" />
-  <meta property="og:site_name" content="OneNizam Business" />
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta
-    name="twitter:title"
-    content="OneNizam Business - Grow Your Salon Business in Pakistan"
-  />
-  <meta
-    name="twitter:description"
-    content="Get more bookings and grow your salon, barber or beauty business online."
-  />
-  <meta name="twitter:image" content="https://business.onenizam.com-og.jpg" />
-
-  <!-- iOS -->
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-  <meta name="apple-mobile-web-app-title" content="OneNizam Business" />
-
-  <link rel="apple-touch-icon" href="./icons/Icon-192.png" />
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="ONE NIZAM Business">
+  <meta name="theme-color" content="#18202D">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <!-- Manifest -->
-  <link rel="manifest" href="./manifest.json" />
+  <title>ONE NIZAM Business</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
 
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "OneNizam Business",
-    "url": "https://business.onenizam.com",
-    "description": "Platform for salon owners and beauty professionals to manage bookings and grow their business in Pakistan.",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://business.onenizam.com/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
-  }
-  </script>
-
-  <!-- CropperJS -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.css"
-    />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.min.js"></script>
-
-  <!-- Flutter bootstrap -->
-    <script>
-      const serviceWorkerVersion = "2223038175";
-    </script>
-    <script src="./flutter_bootstrap.js" async></script>
-    <style>
-      .center {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        margin: 0 -50% 0 0;
-        transform: translate(-50%, -50%);
-      }
-    </style>
-  </head>
-  <body>
-    <div id="loader" class="container">
-      <img src="./img/splash.png" class="center" />
-    </div>
-  </body>
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="account-deletion-store.js"></script>
+  <script src="device-registration-store.js"></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
 </html>

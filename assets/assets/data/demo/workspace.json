@@ -1,0 +1,145 @@
+{
+  "id": "workspace-1",
+  "name": "Salon Azul",
+  "currency": "PKR",
+  "timezone": "Asia/Karachi",
+  "locale": "en-PK",
+  "today": "2026-10-16",
+  "industry": "Beauty & wellness",
+  "businessType": "Salon",
+  "visible": true,
+  "working": true,
+  "contact": {
+    "email": "hello@salonazul.example",
+    "phone": "+923001234567",
+    "website": "https://example.com",
+    "emailUpdates": true,
+    "smsUpdates": false
+  },
+  "locations": [
+    {
+      "id": "location-1",
+      "name": "Gulberg Studio",
+      "address": "24 Main Boulevard, Gulberg, Lahore",
+      "pin": "Gulberg, Lahore",
+      "visible": true,
+      "accepting": true,
+      "primary": true
+    }
+  ],
+  "hours": [
+    {
+      "day": "Sunday",
+      "open": false,
+      "intervals": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "day": "Monday",
+      "open": true,
+      "intervals": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "open": true,
+      "intervals": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "open": true,
+      "intervals": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "day": "Thursday",
+      "open": true,
+      "intervals": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "day": "Friday",
+      "open": true,
+      "intervals": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "day": "Saturday",
+      "open": true,
+      "intervals": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Asad Ullah",
+    "email": "asad@example.com",
+    "phone": "+923001234567",
+    "emailUpdates": true
+  },
+  "preferences": {
+    "theme": "light",
+    "notifications": true
+  },
+  "categories": {
+    "services": [
+      "Colour",
+      "Haircuts",
+      "Nails",
+      "Styling",
+      "Treatments"
+    ],
+    "resources": [
+      "Rooms",
+      "Equipment"
+    ],
+    "staff": [
+      "Stylists",
+      "Reception"
+    ],
+    "customers": [
+      "New",
+      "Returning",
+      "VIP"
+    ]
+  },
+  "media": {
+    "cover": "/web/assets/media/demo/salon.svg",
+    "photos": [
+      "/web/assets/media/demo/salon.svg",
+      "/web/assets/media/demo/chair.svg"
+    ],
+    "teamIds": [
+      "staff-1",
+      "staff-2"
+    ]
+  }
+}
