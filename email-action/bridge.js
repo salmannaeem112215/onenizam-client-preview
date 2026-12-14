@@ -12,4 +12,4 @@ if (incoming.get('mode') === 'signIn' &&
   outgoing.set('challenge', challenge);
   outgoing.set('oobCode', code);
 }
-window.location.replace('/#/email-action' + (outgoing.size ? '?' + outgoing : ''));
+window.location.replace('/auth/email-action' + (outgoing.size ? '?' + outgoing : ''));

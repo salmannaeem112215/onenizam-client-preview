@@ -90,6 +90,15 @@
 
   </head>
   <body>
+    <script>
+      if (location.pathname === '/' && location.hash.startsWith('#/')) {
+        const route = new URL(location.hash.slice(1), location.origin);
+        if (route.origin === location.origin) {
+          const path = route.pathname === '/email-action' ? '/auth/email-action' : route.pathname;
+          history.replaceState(history.state, '', path + route.search);
+        }
+      }
+    </script>
     <script src="account-deletion-store.js"></script>
     <script src="device-registration-store.js"></script>
     <script src="./flutter_bootstrap.js" async></script>
