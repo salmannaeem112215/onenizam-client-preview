@@ -1,0 +1,782 @@
+[
+  {
+    "id": "booking-1",
+    "displayId": "BKG-0001",
+    "customerId": "customer-1",
+    "serviceIds": [
+      "service-1"
+    ],
+    "items": [
+      {
+        "serviceId": "service-1",
+        "name": "Signature Haircut",
+        "price": 150000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-1",
+    "resourceId": "resource-1",
+    "locationId": "location-1",
+    "date": "2026-10-14",
+    "time": "09:00",
+    "duration": 45,
+    "status": "Unconfirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-2",
+    "displayId": "BKG-0002",
+    "customerId": "customer-2",
+    "serviceIds": [
+      "service-2"
+    ],
+    "items": [
+      {
+        "serviceId": "service-2",
+        "name": "Beard Trim",
+        "price": 80000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-2",
+    "resourceId": "resource-2",
+    "locationId": "location-1",
+    "date": "2026-10-14",
+    "time": "10:00",
+    "duration": 30,
+    "status": "Confirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-3",
+    "displayId": "BKG-0003",
+    "customerId": "customer-3",
+    "serviceIds": [
+      "service-3"
+    ],
+    "items": [
+      {
+        "serviceId": "service-3",
+        "name": "Kids Trim",
+        "price": 100000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-3",
+    "resourceId": "resource-3",
+    "locationId": "location-1",
+    "date": "2026-10-14",
+    "time": "11:00",
+    "duration": 30,
+    "status": "Arrived",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-4",
+    "displayId": "BKG-0004",
+    "customerId": "customer-4",
+    "serviceIds": [
+      "service-4"
+    ],
+    "items": [
+      {
+        "serviceId": "service-4",
+        "name": "Blow Dry",
+        "price": 180000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-4",
+    "resourceId": "resource-4",
+    "locationId": "location-1",
+    "date": "2026-10-14",
+    "time": "12:00",
+    "duration": 45,
+    "status": "In service",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-5",
+    "displayId": "BKG-0005",
+    "customerId": "customer-5",
+    "serviceIds": [
+      "service-5"
+    ],
+    "items": [
+      {
+        "serviceId": "service-5",
+        "name": "Bridal Styling",
+        "price": 1500000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-5",
+    "resourceId": "resource-5",
+    "locationId": "location-1",
+    "date": "2026-10-14",
+    "time": "13:00",
+    "duration": 120,
+    "status": "Completed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-6",
+    "displayId": "BKG-0006",
+    "customerId": "customer-6",
+    "serviceIds": [
+      "service-6"
+    ],
+    "items": [
+      {
+        "serviceId": "service-6",
+        "name": "Hair Colour",
+        "price": 650000,
+        "duration": 90,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-6",
+    "resourceId": "resource-6",
+    "locationId": "location-1",
+    "date": "2026-10-14",
+    "time": "14:00",
+    "duration": 90,
+    "status": "Cancelled",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-7",
+    "displayId": "BKG-0007",
+    "customerId": "customer-7",
+    "serviceIds": [
+      "service-7"
+    ],
+    "items": [
+      {
+        "serviceId": "service-7",
+        "name": "Balayage",
+        "price": 1200000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-7",
+    "resourceId": "resource-7",
+    "locationId": "location-1",
+    "date": "2026-10-15",
+    "time": "09:00",
+    "duration": 120,
+    "status": "Unconfirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-8",
+    "displayId": "BKG-0008",
+    "customerId": "customer-8",
+    "serviceIds": [
+      "service-8"
+    ],
+    "items": [
+      {
+        "serviceId": "service-8",
+        "name": "Root Retouch",
+        "price": 350000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-8",
+    "resourceId": "resource-8",
+    "locationId": "location-1",
+    "date": "2026-10-15",
+    "time": "10:00",
+    "duration": 60,
+    "status": "Confirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-9",
+    "displayId": "BKG-0009",
+    "customerId": "customer-9",
+    "serviceIds": [
+      "service-9"
+    ],
+    "items": [
+      {
+        "serviceId": "service-9",
+        "name": "Deep Conditioning",
+        "price": 250000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-1",
+    "resourceId": "resource-9",
+    "locationId": "location-1",
+    "date": "2026-10-15",
+    "time": "11:00",
+    "duration": 45,
+    "status": "Arrived",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-10",
+    "displayId": "BKG-0010",
+    "customerId": "customer-10",
+    "serviceIds": [
+      "service-10"
+    ],
+    "items": [
+      {
+        "serviceId": "service-10",
+        "name": "Signature Facial",
+        "price": 450000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-2",
+    "resourceId": "resource-10",
+    "locationId": "location-1",
+    "date": "2026-10-15",
+    "time": "12:00",
+    "duration": 60,
+    "status": "In service",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-11",
+    "displayId": "BKG-0011",
+    "customerId": "customer-11",
+    "serviceIds": [
+      "service-11"
+    ],
+    "items": [
+      {
+        "serviceId": "service-11",
+        "name": "Manicure",
+        "price": 200000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-3",
+    "resourceId": "resource-1",
+    "locationId": "location-1",
+    "date": "2026-10-15",
+    "time": "13:00",
+    "duration": 45,
+    "status": "Completed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-12",
+    "displayId": "BKG-0012",
+    "customerId": "customer-12",
+    "serviceIds": [
+      "service-12"
+    ],
+    "items": [
+      {
+        "serviceId": "service-12",
+        "name": "Pedicure",
+        "price": 250000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-4",
+    "resourceId": "resource-2",
+    "locationId": "location-1",
+    "date": "2026-10-15",
+    "time": "14:00",
+    "duration": 60,
+    "status": "Cancelled",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-13",
+    "displayId": "BKG-0013",
+    "customerId": "customer-13",
+    "serviceIds": [
+      "service-1"
+    ],
+    "items": [
+      {
+        "serviceId": "service-1",
+        "name": "Signature Haircut",
+        "price": 150000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-5",
+    "resourceId": "resource-1",
+    "locationId": "location-1",
+    "date": "2026-10-16",
+    "time": "09:00",
+    "duration": 45,
+    "status": "Unconfirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-14",
+    "displayId": "BKG-0014",
+    "customerId": "customer-14",
+    "serviceIds": [
+      "service-2"
+    ],
+    "items": [
+      {
+        "serviceId": "service-2",
+        "name": "Beard Trim",
+        "price": 80000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-6",
+    "resourceId": "resource-2",
+    "locationId": "location-1",
+    "date": "2026-10-16",
+    "time": "10:00",
+    "duration": 30,
+    "status": "Confirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-15",
+    "displayId": "BKG-0015",
+    "customerId": "customer-15",
+    "serviceIds": [
+      "service-3"
+    ],
+    "items": [
+      {
+        "serviceId": "service-3",
+        "name": "Kids Trim",
+        "price": 100000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-7",
+    "resourceId": "resource-3",
+    "locationId": "location-1",
+    "date": "2026-10-16",
+    "time": "11:00",
+    "duration": 30,
+    "status": "Arrived",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-16",
+    "displayId": "BKG-0016",
+    "customerId": "customer-16",
+    "serviceIds": [
+      "service-4"
+    ],
+    "items": [
+      {
+        "serviceId": "service-4",
+        "name": "Blow Dry",
+        "price": 180000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-8",
+    "resourceId": "resource-4",
+    "locationId": "location-1",
+    "date": "2026-10-16",
+    "time": "12:00",
+    "duration": 45,
+    "status": "In service",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-17",
+    "displayId": "BKG-0017",
+    "customerId": "customer-17",
+    "serviceIds": [
+      "service-5"
+    ],
+    "items": [
+      {
+        "serviceId": "service-5",
+        "name": "Bridal Styling",
+        "price": 1500000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-1",
+    "resourceId": "resource-5",
+    "locationId": "location-1",
+    "date": "2026-10-16",
+    "time": "13:00",
+    "duration": 120,
+    "status": "Completed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-18",
+    "displayId": "BKG-0018",
+    "customerId": "customer-18",
+    "serviceIds": [
+      "service-6"
+    ],
+    "items": [
+      {
+        "serviceId": "service-6",
+        "name": "Hair Colour",
+        "price": 650000,
+        "duration": 90,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-2",
+    "resourceId": "resource-6",
+    "locationId": "location-1",
+    "date": "2026-10-16",
+    "time": "14:00",
+    "duration": 90,
+    "status": "Cancelled",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-19",
+    "displayId": "BKG-0019",
+    "customerId": "customer-19",
+    "serviceIds": [
+      "service-7"
+    ],
+    "items": [
+      {
+        "serviceId": "service-7",
+        "name": "Balayage",
+        "price": 1200000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-3",
+    "resourceId": "resource-7",
+    "locationId": "location-1",
+    "date": "2026-10-17",
+    "time": "09:00",
+    "duration": 120,
+    "status": "Unconfirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-20",
+    "displayId": "BKG-0020",
+    "customerId": "customer-20",
+    "serviceIds": [
+      "service-8"
+    ],
+    "items": [
+      {
+        "serviceId": "service-8",
+        "name": "Root Retouch",
+        "price": 350000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-4",
+    "resourceId": "resource-8",
+    "locationId": "location-1",
+    "date": "2026-10-17",
+    "time": "10:00",
+    "duration": 60,
+    "status": "Confirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-21",
+    "displayId": "BKG-0021",
+    "customerId": "customer-21",
+    "serviceIds": [
+      "service-9"
+    ],
+    "items": [
+      {
+        "serviceId": "service-9",
+        "name": "Deep Conditioning",
+        "price": 250000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-5",
+    "resourceId": "resource-9",
+    "locationId": "location-1",
+    "date": "2026-10-17",
+    "time": "11:00",
+    "duration": 45,
+    "status": "Arrived",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-22",
+    "displayId": "BKG-0022",
+    "customerId": "customer-22",
+    "serviceIds": [
+      "service-10"
+    ],
+    "items": [
+      {
+        "serviceId": "service-10",
+        "name": "Signature Facial",
+        "price": 450000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-6",
+    "resourceId": "resource-10",
+    "locationId": "location-1",
+    "date": "2026-10-17",
+    "time": "12:00",
+    "duration": 60,
+    "status": "In service",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-23",
+    "displayId": "BKG-0023",
+    "customerId": "customer-23",
+    "serviceIds": [
+      "service-11"
+    ],
+    "items": [
+      {
+        "serviceId": "service-11",
+        "name": "Manicure",
+        "price": 200000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-7",
+    "resourceId": "resource-1",
+    "locationId": "location-1",
+    "date": "2026-10-17",
+    "time": "13:00",
+    "duration": 45,
+    "status": "Completed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-24",
+    "displayId": "BKG-0024",
+    "customerId": "customer-24",
+    "serviceIds": [
+      "service-12"
+    ],
+    "items": [
+      {
+        "serviceId": "service-12",
+        "name": "Pedicure",
+        "price": 250000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-8",
+    "resourceId": "resource-2",
+    "locationId": "location-1",
+    "date": "2026-10-17",
+    "time": "14:00",
+    "duration": 60,
+    "status": "Cancelled",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-25",
+    "displayId": "BKG-0025",
+    "customerId": "customer-1",
+    "serviceIds": [
+      "service-1"
+    ],
+    "items": [
+      {
+        "serviceId": "service-1",
+        "name": "Signature Haircut",
+        "price": 150000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-1",
+    "resourceId": "resource-1",
+    "locationId": "location-1",
+    "date": "2026-10-19",
+    "time": "09:00",
+    "duration": 45,
+    "status": "Unconfirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-26",
+    "displayId": "BKG-0026",
+    "customerId": "customer-2",
+    "serviceIds": [
+      "service-2"
+    ],
+    "items": [
+      {
+        "serviceId": "service-2",
+        "name": "Beard Trim",
+        "price": 80000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-2",
+    "resourceId": "resource-2",
+    "locationId": "location-1",
+    "date": "2026-10-19",
+    "time": "10:00",
+    "duration": 30,
+    "status": "Confirmed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-27",
+    "displayId": "BKG-0027",
+    "customerId": "customer-3",
+    "serviceIds": [
+      "service-3"
+    ],
+    "items": [
+      {
+        "serviceId": "service-3",
+        "name": "Kids Trim",
+        "price": 100000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-3",
+    "resourceId": "resource-3",
+    "locationId": "location-1",
+    "date": "2026-10-19",
+    "time": "11:00",
+    "duration": 30,
+    "status": "Arrived",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-28",
+    "displayId": "BKG-0028",
+    "customerId": "customer-4",
+    "serviceIds": [
+      "service-4"
+    ],
+    "items": [
+      {
+        "serviceId": "service-4",
+        "name": "Blow Dry",
+        "price": 180000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-4",
+    "resourceId": "resource-4",
+    "locationId": "location-1",
+    "date": "2026-10-19",
+    "time": "12:00",
+    "duration": 45,
+    "status": "In service",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-29",
+    "displayId": "BKG-0029",
+    "customerId": "customer-5",
+    "serviceIds": [
+      "service-5"
+    ],
+    "items": [
+      {
+        "serviceId": "service-5",
+        "name": "Bridal Styling",
+        "price": 1500000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-5",
+    "resourceId": "resource-5",
+    "locationId": "location-1",
+    "date": "2026-10-19",
+    "time": "13:00",
+    "duration": 120,
+    "status": "Completed",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  },
+  {
+    "id": "booking-30",
+    "displayId": "BKG-0030",
+    "customerId": "customer-6",
+    "serviceIds": [
+      "service-6"
+    ],
+    "items": [
+      {
+        "serviceId": "service-6",
+        "name": "Hair Colour",
+        "price": 650000,
+        "duration": 90,
+        "quantity": 1
+      }
+    ],
+    "staffId": "staff-6",
+    "resourceId": "resource-6",
+    "locationId": "location-1",
+    "date": "2026-10-19",
+    "time": "14:00",
+    "duration": 90,
+    "status": "Cancelled",
+    "notes": "Sample appointment",
+    "source": "Demo workspace"
+  }
+]

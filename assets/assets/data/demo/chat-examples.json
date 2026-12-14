@@ -1,0 +1,423 @@
+[
+  {
+    "customerId": "customer-1",
+    "messages": [
+      {
+        "id": "chat-example-welcome",
+        "text": "Hi! I would like to confirm my appointment and share a reference photo.",
+        "direction": "in",
+        "time": "10:00",
+        "dayOffset": -1,
+        "attachments": [],
+        "sample": true
+      },
+      {
+        "id": "chat-example-confirmed",
+        "text": "Your appointment is confirmed. Please send the style you have in mind.",
+        "direction": "out",
+        "time": "10:02",
+        "dayOffset": -1,
+        "attachments": [],
+        "sample": true,
+        "delivery": "seen"
+      },
+      {
+        "id": "chat-example-incoming-png",
+        "text": "This is the salon reference I wanted to share.",
+        "direction": "in",
+        "time": "10:05",
+        "dayOffset": -1,
+        "attachments": [
+          {
+            "id": "chat-example-file-salon-reference.png",
+            "name": "salon-reference.png",
+            "type": "image/png",
+            "size": 1221612,
+            "url": "/web/assets/media/demo/chat/salon-reference.png"
+          }
+        ],
+        "sample": true
+      },
+      {
+        "id": "chat-example-outgoing-jpg",
+        "text": "Thanks! Here is the consultation reference for your visit.",
+        "direction": "out",
+        "time": "10:07",
+        "dayOffset": -1,
+        "attachments": [
+          {
+            "id": "chat-example-file-consultation-reference.jpg",
+            "name": "consultation-reference.jpg",
+            "type": "image/jpeg",
+            "size": 72884,
+            "url": "/web/assets/media/demo/chat/consultation-reference.jpg"
+          }
+        ],
+        "sample": true,
+        "delivery": "received"
+      },
+      {
+        "id": "chat-example-outgoing-guide",
+        "text": "Please review this appointment guide before you arrive.",
+        "direction": "out",
+        "time": "11:00",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-appointment-guide.pdf",
+            "name": "appointment-guide.pdf",
+            "type": "application/pdf",
+            "size": 1745,
+            "url": "/web/assets/media/demo/chat/appointment-guide.pdf"
+          }
+        ],
+        "sample": true,
+        "delivery": "seen"
+      },
+      {
+        "id": "chat-example-customer-thanks",
+        "text": "Thank you! The guide is helpful. Can I also bring another reference?",
+        "direction": "in",
+        "time": "11:02",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true
+      },
+      {
+        "id": "chat-example-latest-sent",
+        "text": "Of course. Bring both references and we will discuss them together.",
+        "direction": "out",
+        "time": "11:04",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "sent"
+      }
+    ]
+  },
+  {
+    "customerId": "customer-2",
+    "messages": [
+      {
+        "id": "chat-example-gallery-intro",
+        "text": "Here are the three reference formats from my phone.",
+        "direction": "in",
+        "time": "09:20",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true
+      },
+      {
+        "id": "chat-example-gallery-files",
+        "text": "",
+        "direction": "in",
+        "time": "09:21",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-salon-reference.png",
+            "name": "salon-reference.png",
+            "type": "image/png",
+            "size": 1221612,
+            "url": "/web/assets/media/demo/chat/salon-reference.png"
+          },
+          {
+            "id": "chat-example-file-consultation-reference.jpg",
+            "name": "consultation-reference.jpg",
+            "type": "image/jpeg",
+            "size": 72884,
+            "url": "/web/assets/media/demo/chat/consultation-reference.jpg"
+          },
+          {
+            "id": "chat-example-file-style-reference.webp",
+            "name": "style-reference.webp",
+            "type": "image/webp",
+            "size": 27728,
+            "url": "/web/assets/media/demo/chat/style-reference.webp"
+          }
+        ],
+        "sample": true
+      },
+      {
+        "id": "chat-example-gallery-response",
+        "text": "All three references are clear. We can review them during your consultation.",
+        "direction": "out",
+        "time": "09:25",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "seen"
+      },
+      {
+        "id": "chat-example-outgoing-webp",
+        "text": "This WebP reference is also available to download.",
+        "direction": "out",
+        "time": "09:28",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-style-reference.webp",
+            "name": "style-reference.webp",
+            "type": "image/webp",
+            "size": 27728,
+            "url": "/web/assets/media/demo/chat/style-reference.webp"
+          }
+        ],
+        "sample": true,
+        "delivery": "received"
+      }
+    ]
+  },
+  {
+    "customerId": "customer-3",
+    "messages": [
+      {
+        "id": "chat-example-documents-intro",
+        "text": "Could you send me the appointment preparation and aftercare notes?",
+        "direction": "in",
+        "time": "13:00",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true
+      },
+      {
+        "id": "chat-example-documents-both",
+        "text": "Here are the PDF guide and the plain-text aftercare notes.",
+        "direction": "out",
+        "time": "13:02",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-appointment-guide.pdf",
+            "name": "appointment-guide.pdf",
+            "type": "application/pdf",
+            "size": 1745,
+            "url": "/web/assets/media/demo/chat/appointment-guide.pdf"
+          },
+          {
+            "id": "chat-example-file-aftercare-notes.txt",
+            "name": "aftercare-notes.txt",
+            "type": "text/plain",
+            "size": 219,
+            "url": "/web/assets/media/demo/chat/aftercare-notes.txt"
+          }
+        ],
+        "sample": true,
+        "delivery": "seen"
+      },
+      {
+        "id": "chat-example-incoming-txt",
+        "text": "I have added my notes here as a text file.",
+        "direction": "in",
+        "time": "13:04",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-aftercare-notes.txt",
+            "name": "aftercare-notes.txt",
+            "type": "text/plain",
+            "size": 219,
+            "url": "/web/assets/media/demo/chat/aftercare-notes.txt"
+          }
+        ],
+        "sample": true
+      },
+      {
+        "id": "chat-example-attachment-only",
+        "text": "",
+        "direction": "out",
+        "time": "13:05",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-appointment-guide.pdf",
+            "name": "appointment-guide.pdf",
+            "type": "application/pdf",
+            "size": 1745,
+            "url": "/web/assets/media/demo/chat/appointment-guide.pdf"
+          }
+        ],
+        "sample": true,
+        "delivery": "sent"
+      }
+    ]
+  },
+  {
+    "customerId": "customer-4",
+    "messages": [
+      {
+        "id": "chat-example-delivery-intro",
+        "text": "Can you show me the message status examples?",
+        "direction": "in",
+        "time": "14:00",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true
+      },
+      {
+        "id": "chat-example-status-saved",
+        "text": "A message saved in this browser.",
+        "direction": "out",
+        "time": "14:01",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "saved"
+      },
+      {
+        "id": "chat-example-status-sent",
+        "text": "A sent message has one check mark.",
+        "direction": "out",
+        "time": "14:02",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "sent"
+      },
+      {
+        "id": "chat-example-status-received",
+        "text": "A received message has two check marks.",
+        "direction": "out",
+        "time": "14:03",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "received"
+      },
+      {
+        "id": "chat-example-status-seen",
+        "text": "A seen message has highlighted double checks.",
+        "direction": "out",
+        "time": "14:04",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "seen"
+      },
+      {
+        "id": "chat-example-status-sending",
+        "text": "This is a pending message example.",
+        "direction": "out",
+        "time": "14:05",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "sending"
+      },
+      {
+        "id": "chat-example-status-failed",
+        "text": "This is a failed message example. You can retry saving it.",
+        "direction": "out",
+        "time": "14:06",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "failed"
+      }
+    ]
+  },
+  {
+    "customerId": "customer-5",
+    "messages": [
+      {
+        "id": "chat-example-multiline",
+        "text": "My preferences:\n1. Keep the length.\n2. Use fragrance-free products.\n3. Please confirm the final price before starting.",
+        "direction": "in",
+        "time": "15:00",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true
+      },
+      {
+        "id": "chat-example-emoji",
+        "text": "Noted! We will discuss everything before starting. Thank you! \ud83d\udc4d\u2728",
+        "direction": "out",
+        "time": "15:03",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "seen"
+      },
+      {
+        "id": "chat-example-long",
+        "text": "I have a few questions about the consultation, the treatment duration and the products you recommend. Please keep these notes with my booking so the professional can review them before the appointment.",
+        "direction": "in",
+        "time": "15:05",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true
+      }
+    ]
+  },
+  {
+    "customerId": "customer-6",
+    "messages": [
+      {
+        "id": "chat-example-incoming-pdf",
+        "text": "Here is the guide I downloaded earlier.",
+        "direction": "in",
+        "time": "16:00",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-appointment-guide.pdf",
+            "name": "appointment-guide.pdf",
+            "type": "application/pdf",
+            "size": 1745,
+            "url": "/web/assets/media/demo/chat/appointment-guide.pdf"
+          }
+        ],
+        "sample": true
+      },
+      {
+        "id": "chat-example-incoming-jpg",
+        "text": "",
+        "direction": "in",
+        "time": "16:01",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-consultation-reference.jpg",
+            "name": "consultation-reference.jpg",
+            "type": "image/jpeg",
+            "size": 72884,
+            "url": "/web/assets/media/demo/chat/consultation-reference.jpg"
+          }
+        ],
+        "sample": true
+      },
+      {
+        "id": "chat-example-incoming-webp",
+        "text": "",
+        "direction": "in",
+        "time": "16:02",
+        "dayOffset": 0,
+        "attachments": [
+          {
+            "id": "chat-example-file-style-reference.webp",
+            "name": "style-reference.webp",
+            "type": "image/webp",
+            "size": 27728,
+            "url": "/web/assets/media/demo/chat/style-reference.webp"
+          }
+        ],
+        "sample": true
+      },
+      {
+        "id": "chat-example-photo-reply",
+        "text": "Thanks for sharing. Your references and document are attached to this conversation.",
+        "direction": "out",
+        "time": "16:05",
+        "dayOffset": 0,
+        "attachments": [],
+        "sample": true,
+        "delivery": "received"
+      }
+    ]
+  },
+  {
+    "customerId": "customer-7",
+    "messages": [],
+    "emptyExample": true
+  }
+]

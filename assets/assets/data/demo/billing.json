@@ -1,0 +1,52 @@
+{
+  "plan": "Professional",
+  "cancelled": false,
+  "method": {
+    "brand": "Visa",
+    "last4": "4242",
+    "expiry": "12/28"
+  },
+  "contact": {
+    "name": "Asad Ullah",
+    "email": "billing@example.com",
+    "address": "24 Main Boulevard, Lahore"
+  },
+  "invoices": [
+    {
+      "id": "INV-2026-001",
+      "date": "2026-10-16",
+      "total": 850000,
+      "status": "Paid"
+    },
+    {
+      "id": "INV-2026-002",
+      "date": "2026-09-16",
+      "total": 850000,
+      "status": "Paid"
+    },
+    {
+      "id": "INV-2026-003",
+      "date": "2026-08-17",
+      "total": 850000,
+      "status": "Paid"
+    },
+    {
+      "id": "INV-2026-004",
+      "date": "2026-07-18",
+      "total": 850000,
+      "status": "Paid"
+    },
+    {
+      "id": "INV-2026-005",
+      "date": "2026-06-18",
+      "total": 850000,
+      "status": "Paid"
+    },
+    {
+      "id": "INV-2026-006",
+      "date": "2026-05-19",
+      "total": 850000,
+      "status": "Paid"
+    }
+  ]
+}

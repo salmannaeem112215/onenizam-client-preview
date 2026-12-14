@@ -1,0 +1,506 @@
+[
+  {
+    "id": "sale-1",
+    "displayId": "SAL-0001",
+    "bookingId": "booking-1",
+    "customerId": "customer-1",
+    "items": [
+      {
+        "serviceId": "service-1",
+        "name": "Signature Haircut",
+        "price": 150000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 150000,
+    "payment": "Paid",
+    "method": "Cash",
+    "date": "2026-10-16",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-2",
+    "displayId": "SAL-0002",
+    "bookingId": "booking-2",
+    "customerId": "customer-2",
+    "items": [
+      {
+        "serviceId": "service-2",
+        "name": "Beard Trim",
+        "price": 80000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 80000,
+    "payment": "Paid",
+    "method": "Card",
+    "date": "2026-10-15",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-3",
+    "displayId": "SAL-0003",
+    "bookingId": "booking-3",
+    "customerId": "customer-3",
+    "items": [
+      {
+        "serviceId": "service-3",
+        "name": "Kids Trim",
+        "price": 100000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 100000,
+    "payment": "Unpaid",
+    "method": "Cash",
+    "date": "2026-10-14",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-4",
+    "displayId": "SAL-0004",
+    "bookingId": "booking-4",
+    "customerId": "customer-4",
+    "items": [
+      {
+        "serviceId": "service-4",
+        "name": "Blow Dry",
+        "price": 180000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 180000,
+    "payment": "Refunded",
+    "method": "Card",
+    "date": "2026-10-13",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-5",
+    "displayId": "SAL-0005",
+    "bookingId": "booking-5",
+    "customerId": "customer-5",
+    "items": [
+      {
+        "serviceId": "service-5",
+        "name": "Bridal Styling",
+        "price": 1500000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 1500000,
+    "payment": "Paid",
+    "method": "Cash",
+    "date": "2026-10-12",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-6",
+    "displayId": "SAL-0006",
+    "bookingId": "booking-6",
+    "customerId": "customer-6",
+    "items": [
+      {
+        "serviceId": "service-6",
+        "name": "Hair Colour",
+        "price": 650000,
+        "duration": 90,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 650000,
+    "payment": "Paid",
+    "method": "Card",
+    "date": "2026-10-11",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-7",
+    "displayId": "SAL-0007",
+    "bookingId": "booking-7",
+    "customerId": "customer-7",
+    "items": [
+      {
+        "serviceId": "service-7",
+        "name": "Balayage",
+        "price": 1200000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 1200000,
+    "payment": "Unpaid",
+    "method": "Cash",
+    "date": "2026-10-10",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-8",
+    "displayId": "SAL-0008",
+    "bookingId": "booking-8",
+    "customerId": "customer-8",
+    "items": [
+      {
+        "serviceId": "service-8",
+        "name": "Root Retouch",
+        "price": 350000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 350000,
+    "payment": "Refunded",
+    "method": "Card",
+    "date": "2026-10-09",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-9",
+    "displayId": "SAL-0009",
+    "bookingId": "booking-9",
+    "customerId": "customer-9",
+    "items": [
+      {
+        "serviceId": "service-9",
+        "name": "Deep Conditioning",
+        "price": 250000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 250000,
+    "payment": "Paid",
+    "method": "Cash",
+    "date": "2026-10-08",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-10",
+    "displayId": "SAL-0010",
+    "bookingId": "booking-10",
+    "customerId": "customer-10",
+    "items": [
+      {
+        "serviceId": "service-10",
+        "name": "Signature Facial",
+        "price": 450000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 450000,
+    "payment": "Paid",
+    "method": "Card",
+    "date": "2026-10-07",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-11",
+    "displayId": "SAL-0011",
+    "bookingId": "booking-11",
+    "customerId": "customer-11",
+    "items": [
+      {
+        "serviceId": "service-11",
+        "name": "Manicure",
+        "price": 200000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 200000,
+    "payment": "Unpaid",
+    "method": "Cash",
+    "date": "2026-10-06",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-12",
+    "displayId": "SAL-0012",
+    "bookingId": "booking-12",
+    "customerId": "customer-12",
+    "items": [
+      {
+        "serviceId": "service-12",
+        "name": "Pedicure",
+        "price": 250000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 250000,
+    "payment": "Refunded",
+    "method": "Card",
+    "date": "2026-10-05",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-13",
+    "displayId": "SAL-0013",
+    "bookingId": "booking-13",
+    "customerId": "customer-13",
+    "items": [
+      {
+        "serviceId": "service-1",
+        "name": "Signature Haircut",
+        "price": 150000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 150000,
+    "payment": "Paid",
+    "method": "Cash",
+    "date": "2026-10-04",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-14",
+    "displayId": "SAL-0014",
+    "bookingId": "booking-14",
+    "customerId": "customer-14",
+    "items": [
+      {
+        "serviceId": "service-2",
+        "name": "Beard Trim",
+        "price": 80000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 80000,
+    "payment": "Paid",
+    "method": "Card",
+    "date": "2026-10-03",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-15",
+    "displayId": "SAL-0015",
+    "bookingId": "booking-15",
+    "customerId": "customer-15",
+    "items": [
+      {
+        "serviceId": "service-3",
+        "name": "Kids Trim",
+        "price": 100000,
+        "duration": 30,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 100000,
+    "payment": "Unpaid",
+    "method": "Cash",
+    "date": "2026-10-02",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-16",
+    "displayId": "SAL-0016",
+    "bookingId": "booking-16",
+    "customerId": "customer-16",
+    "items": [
+      {
+        "serviceId": "service-4",
+        "name": "Blow Dry",
+        "price": 180000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 180000,
+    "payment": "Refunded",
+    "method": "Card",
+    "date": "2026-10-01",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-17",
+    "displayId": "SAL-0017",
+    "bookingId": "booking-17",
+    "customerId": "customer-17",
+    "items": [
+      {
+        "serviceId": "service-5",
+        "name": "Bridal Styling",
+        "price": 1500000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 1500000,
+    "payment": "Paid",
+    "method": "Cash",
+    "date": "2026-09-30",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-18",
+    "displayId": "SAL-0018",
+    "bookingId": "booking-18",
+    "customerId": "customer-18",
+    "items": [
+      {
+        "serviceId": "service-6",
+        "name": "Hair Colour",
+        "price": 650000,
+        "duration": 90,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 650000,
+    "payment": "Paid",
+    "method": "Card",
+    "date": "2026-09-29",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-19",
+    "displayId": "SAL-0019",
+    "bookingId": "booking-19",
+    "customerId": "customer-19",
+    "items": [
+      {
+        "serviceId": "service-7",
+        "name": "Balayage",
+        "price": 1200000,
+        "duration": 120,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 1200000,
+    "payment": "Unpaid",
+    "method": "Cash",
+    "date": "2026-09-28",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-20",
+    "displayId": "SAL-0020",
+    "bookingId": "booking-20",
+    "customerId": "customer-20",
+    "items": [
+      {
+        "serviceId": "service-8",
+        "name": "Root Retouch",
+        "price": 350000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 350000,
+    "payment": "Refunded",
+    "method": "Card",
+    "date": "2026-09-27",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-21",
+    "displayId": "SAL-0021",
+    "bookingId": "booking-21",
+    "customerId": "customer-21",
+    "items": [
+      {
+        "serviceId": "service-9",
+        "name": "Deep Conditioning",
+        "price": 250000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 250000,
+    "payment": "Paid",
+    "method": "Cash",
+    "date": "2026-09-26",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-22",
+    "displayId": "SAL-0022",
+    "bookingId": "booking-22",
+    "customerId": "customer-22",
+    "items": [
+      {
+        "serviceId": "service-10",
+        "name": "Signature Facial",
+        "price": 450000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 450000,
+    "payment": "Paid",
+    "method": "Card",
+    "date": "2026-09-25",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-23",
+    "displayId": "SAL-0023",
+    "bookingId": "booking-23",
+    "customerId": "customer-23",
+    "items": [
+      {
+        "serviceId": "service-11",
+        "name": "Manicure",
+        "price": 200000,
+        "duration": 45,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 200000,
+    "payment": "Unpaid",
+    "method": "Cash",
+    "date": "2026-09-24",
+    "locationId": "location-1"
+  },
+  {
+    "id": "sale-24",
+    "displayId": "SAL-0024",
+    "bookingId": "booking-24",
+    "customerId": "customer-24",
+    "items": [
+      {
+        "serviceId": "service-12",
+        "name": "Pedicure",
+        "price": 250000,
+        "duration": 60,
+        "quantity": 1
+      }
+    ],
+    "discount": 0,
+    "total": 250000,
+    "payment": "Refunded",
+    "method": "Card",
+    "date": "2026-09-23",
+    "locationId": "location-1"
+  }
+]
