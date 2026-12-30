@@ -41834,7 +41834,8 @@ aEy:function aEy(a){this.a=a},
 aEl:function aEl(a,b){this.a=a
 this.b=b},
 aEm:function aEm(a){this.a=a},
-aEE:function aEE(a){this.a=a},
+aEE:function aEE(a,b){this.a=a
+this.b=b},
 aEF:function aEF(a,b){this.a=a
 this.b=b},
 aEG:function aEG(a){this.a=a},
@@ -151875,7 +151876,7 @@ i.p4=i.ax.alm()
 i.db=!0
 s=i.dx.ch.gj()
 r=s==null
-q=r?h:A.dj(s.x,new A.aEE(c))
+q=r?h:A.dj(s.x,new A.aEE(c,a))
 p=r?h:A.dj(s.w,new A.aEF(q,a))
 o=q==null
 n=o?h:q.d
@@ -152262,7 +152263,10 @@ $1(a){var s=this.a
 if(!s.fx$)s.k2.sj("Draft could not be saved: "+A.n(a))},
 $S:38}
 A.aEE.prototype={
-$1(a){return a.a===this.a},
+$1(a){var s=this.a
+if(s!=null)s=a.a===s
+else{s=this.b
+s=s!=null&&s.length!==0&&a.c===s&&a.y==="Paid"&&a.at.length===0}return s},
 $S:40}
 A.aEF.prototype={
 $1(a){var s=this.a
