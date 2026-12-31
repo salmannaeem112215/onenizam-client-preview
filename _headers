@@ -1,0 +1,8 @@
+# Everything else is checked with the server on each visit, so a new version
+# shows at once. These text fonts never change under the same name.
+/assets/assets/fonts/Inter-*
+  Cache-Control: public, max-age=31536000
+/assets/assets/fonts/PlusJakartaSans-*
+  Cache-Control: public, max-age=31536000
+/assets/assets/media/*
+  Cache-Control: public, max-age=86400
