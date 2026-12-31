@@ -81,6 +81,22 @@
   }
   </script>
 
+  <!-- Fetch these with the page instead of one after another. -->
+  <link rel="preload" href="main.dart.js" as="script" />
+  <link rel="preload" href="assets/FontManifest.json" as="fetch" crossorigin="anonymous" />
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin />
+
+  <!-- The app's own loading circle, until Flutter draws its first frame. -->
+  <style>
+    #app-loading {
+      position: fixed; inset: 0; margin: auto; width: 36px; height: 36px;
+      box-sizing: border-box; border: 4px solid #18202d;
+      border-right-color: transparent; border-radius: 50%;
+      animation: app-loading 1s linear infinite;
+    }
+    @keyframes app-loading { to { transform: rotate(360deg); } }
+  </style>
+
   <!-- CropperJS -->
     <link
       rel="stylesheet"
@@ -90,6 +106,10 @@
 
   </head>
   <body>
+    <div id="app-loading" role="progressbar" aria-label="Loading"></div>
+    <script>
+      addEventListener('flutter-first-frame', () => document.getElementById('app-loading')?.remove(), {once: true});
+    </script>
     <script>
       if (location.pathname === '/' && location.hash.startsWith('#/')) {
         const route = new URL(location.hash.slice(1), location.origin);
